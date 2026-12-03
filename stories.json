@@ -1,0 +1,314 @@
+{
+  "date": "Thursday, 3 December 2026",
+  "leads": [
+    {
+      "claim": false,
+      "deck": "What happens to his $160bn fortune — and the empire he built.",
+      "headline": "Warren Buffett dies aged 96; tributes pour in for the investing legend",
+      "kicker": "OMAHA",
+      "source": "Reuters"
+    },
+    {
+      "claim": false,
+      "deck": "Ten killed in Kyiv as strikes hit the capital in daylight.",
+      "headline": "Russian attacks across Ukraine kill at least 24; German embassy damaged",
+      "kicker": "KYIV",
+      "source": "BBC"
+    },
+    {
+      "claim": false,
+      "deck": "Court approves $35m Epstein estate payout to victims.",
+      "headline": "US Senate passes Epstein transparency bill, sending it to Trump's desk",
+      "kicker": "WASHINGTON",
+      "source": "BBC"
+    }
+  ],
+  "sections": [
+    {
+      "name": "NORTH AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Nvidia chief Huang grilled by US Senate over China spy claims; Republicans call testimony evasive",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "US Supreme Court divided over bans on assault-style rifles",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "California battered by storms: flash flooding and rescues; deadly floods hit southern California and northern Mexico",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Ford recalls nearly 800,000 SUVs over carbon monoxide risk",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Two children and police officer killed by man in New Jersey",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Trump condemns vote to strip John Wayne's name from California airport",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Judge dismisses Trump administration transgender sports case against Maine",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "US weighs new Arctic strategy pushing allies to ramp up security spending",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "EUROPE",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Spain's right wins absolute majority: PP 132, Vox 52, PSOE 116; Sanchez concedes",
+          "source": "Le Monde"
+        },
+        {
+          "claim": false,
+          "headline": "UK electric car sales hit record 34.3% share in November",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "French bank Bred Banque Populaire hit by cyberattack on 1 December",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "UK police arrest two on suspicion of aiding Iranian intelligence",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Greta Thunberg warns fascism rising 'everywhere' as Swedish far right rally",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Estonia closing all border crossings with Russia",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "France strike puts wages and students' futures in the spotlight",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE EAST",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Tehran threatens to hit regional energy hubs if attacked; Guards navy says Iran will act against US blockade",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "US-Saudi bond under strain as Iraq's OPEC fight exposes rift; Senate to vote on Trump nuclear deal",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Gaza winter storm floods 20,000 tents, raises meningitis fears",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Eisenkot inks deal with Bennett; has until 6 December to form a government",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "King Charles and Pope Leo condemn Israeli settler attacks on West Bank churches",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "UAE close to $800m BrahMos missile deal with India",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Israel to seek death penalty for Palestinian in first case under new law",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "UAE withdraws from Quad group set up to end war in Sudan",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "AFRICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Famine warnings 'flashing red' in Somalia, South Sudan and Sudan, UN says",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Malawi fuel crisis: 'I have waited a week just to get back to work'",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Morocco's Hakimi named African Player of the Year",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Ugandan music legend Jose Chameleone dies aged 47",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Cape Town's housing crisis prices residents out of paradise",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Sudan's disappeared: displacement and detentions tear families apart",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "LATIN AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Bukele threatens Haitian gang members if they do not surrender",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Why Mexico's disappeared families search its prisons for answers",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "ASIA-PACIFIC",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Kim pledges 'most special' ties with China in first state visit",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "China tested a new space-based weapon, Pentagon says",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Duterte pleads not guilty as ICC trial opens",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Tencent, Alibaba and ByteDance shift Nvidia budgets to domestic chips",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "India and Pakistan have a new battlefield: Netflix",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Indian rupee seen weakening; Reserve Bank expected to raise rates Friday",
+          "source": "Reuters"
+        },
+        {
+          "claim": true,
+          "headline": "Myanmar air raids kill at least 70 civilians, including children",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Kashmiris protest India building Himalayan road at glacial lake",
+          "source": "Al Jazeera"
+        }
+      ]
+    },
+    {
+      "name": "WORLD",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "AI firms found flaws in encryption in use, NSA says",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "OpenAI models beat UK watchdog's toughest-ever cybersecurity test",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": true,
+          "headline": "Russia says it downed 852 Ukrainian drones overnight",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Business Insider cuts a quarter of its staff in layoffs",
+          "source": "Al Jazeera"
+        }
+      ]
+    }
+  ],
+  "title": "THE WORLD"
+}
